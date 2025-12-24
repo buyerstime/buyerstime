@@ -1,0 +1,296 @@
+{
+  "storeName": "Best Deal's",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "P001",
+      "category": "Outdoor & Toys",
+      "originalName": "Pool Water Gun Squirt",
+      "displayName": "Item 001",
+      "ActualPrice": 5,
+      "price": 2,
+      "productUrl": "https://a.co/d/fyEL747",
+      "image": "img/001.png"
+    },
+    {
+      "id": "P002",
+      "category": "Electronics",
+      "originalName": "Ultra-fast 5400 Mbps WiFi across three bands for seamless gaming, streaming, and browsing on all devices. You don't want to miss it!",
+      "displayName": "Item 002",
+      "ActualPrice": 149.99,
+      "price": 90,
+      "productUrl": "https://a.co/d/hwQKNyn",
+      "image": "img/002.png"
+    },
+    {
+      "id": "P003",
+      "category": "Electronics",
+      "originalName": "Amazon Basics External SSD",
+      "displayName": "Item 003",
+        "ActualPrice": 135,
+      "price": 80,
+      "productUrl": "https://a.co/d/h6VCoQx",
+      "image": "img/003.png"
+    },
+    {
+      "id": "P004",
+      "category": "Arts & Crafts",
+      "originalName": "Handy Art Tempera Paint",
+      "displayName": "Item 004",
+        "ActualPrice": 9.49,
+      "price": 5,
+      "productUrl": "https://a.co/d/3x10eF6",
+      "image": "img/004.png"
+    },
+    {
+      "id": "P005",
+      "category": "Automotive",
+      "originalName": "Garage-Pro Bumper Bracket",
+      "displayName": "Item 005",
+    "ActualPrice": 18.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/7uYAPJy",
+      "image": "img/005.png"
+    },
+    {
+      "id": "P006",
+      "category": "Automotive",
+      "originalName": "Pair(2) Engine Motor Mount Kit",
+      "displayName": "Item 006",
+        "ActualPrice": 34.99,
+      "price": 20,
+      "productUrl": "https://a.co/d/0UQEctf",
+      "image": "img/006.png"
+    },
+    {
+      "id": "P007",
+      "category": "Automotive",
+      "originalName": "ACDelco Brake Hose",
+      "displayName": "Item 007",
+      "ActualPrice": 16.49,
+      "price": 10,
+      "productUrl": "https://a.co/d/e3pXRN2",
+      "image": "img/007.png"
+    },
+    {
+      "id": "P008",
+      "category": "Costumes & Masks",
+      "originalName": "Derlinvine Donkey Mask, Latex Animal Head Mask",
+      "displayName": "Item 008",
+        "ActualPrice": 22.99,
+      "price":10,
+      "productUrl": "https://a.co/d/00W2LoT",
+      "image": "img/008.png"
+    },
+    {
+      "id": "P009",
+      "category": "Music & Audio",
+      "originalName": "Professional Saxophone Mouthpiece, 5C Gold Brass, 10.5cm Length, with 2 Pads and Cover for Smooth Play",
+      "displayName": "Item 009",
+      "ActualPrice": 19.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/3wo0UeN",
+      "image": "img/009.png"
+    },
+    {
+      "id": "P010",
+      "category": "Computing Accessories",
+      "originalName": "This JETech case offers comprehensive protection for your iPad Pro 11-inch with a slim, colorful design and features like auto wake/sleep. Others are loving it!",
+      "displayName": "Item 010",
+      "ActualPrice": 14.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/j5oM6U9",
+      "image": "img/010.png"
+    },
+    {
+      "id": "P011",
+      "category": "Computing Accessories",
+      "originalName": "MOSISO Compatible with MacBook Air",
+      "displayName": "Item 011",
+      "ActualPrice": 15.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/6Y3BEWC",
+      "image": "img/011.png"
+    },
+    {
+      "id": "P012",
+      "category": "Music & Audio",
+      "originalName": "Lightning to Dual TS Mono Stereo",
+      "displayName": "Item 012",
+      "ActualPrice": 12.49,
+      "price": 10,
+      "productUrl": "https://a.co/d/8tGjaZo",
+      "image": "img/012.png"
+    },
+    {
+      "id": "P013",
+      "category": "Personal Care",
+      "originalName": "This compatible charger is waterproof, portable, and works with most Oral-B electric toothbrushes for a safe and convenient charging experience. Check it out on Amazon now!",
+      "displayName": "Item 013",    
+        "ActualPrice": 10.99,
+      "price": 5,
+      "productUrl": "https://a.co/d/f56tAzp",
+      "image": "img/013.png"
+    },
+    {
+      "id": "P014",
+      "category": "Garden Tools",
+      "originalName": "Garden Power Tool Brush Cutter Accessories Universal Brushcutter Trimmer Head Dual-Purpose Weeding Head for Water and Dry",
+      "displayName": "Item 014",
+        "ActualPrice": 24.99,
+      "price": 15,
+      "productUrl": "https://a.co/d/7UKtIKD",
+      "image": "img/014.png"
+    },
+    {
+      "id": "P015",
+      "category": "Automotive",
+      "originalName": "VAMOTA Headlight Bulb",
+      "displayName": "Item 015",
+        "ActualPrice": 29.99,
+      "price": 15,
+      "productUrl": "https://a.co/d/86wSnFo",
+      "image": "img/015.png"
+    },
+    {
+      "id": "P016",
+      "category": "Home Improvement",
+      "originalName": "YOLISTIC Fuse 1/4 x 1 1/4",
+      "displayName": "Item 016",
+        "ActualPrice": 14.99,
+      "price": 5,
+      "productUrl": "https://a.co/d/eBe4WSs",
+      "image": "img/016.png"
+    },
+    {
+      "id": "P017",
+      "category": "Home Organization",
+      "originalName": "Upgraded wall mount with cable clip for tidy vacuum cord Electronics and easy access. Check it out now!",
+      "displayName": "Item 017",
+      "ActualPrice": 13.99,
+      "price": 5,
+      "productUrl": "https://a.co/d/iBm6L8L",
+      "image": "img/017.png"
+    },
+    {
+      "id": "P018",
+      "category": "Home Improvement",
+      "originalName": "Gxcdizx LED Light Set",
+      "displayName": "Item 018",
+        "ActualPrice": 33.99,
+      "price": 20,
+      "productUrl": "https://a.co/d/7Hpwbap",
+      "image": "img/018.png"
+    },
+    {
+      "id": "P019",
+      "category": "Home Improvement",
+      "originalName": "Lesso America Pipe Fitting",
+      "displayName": "Item 019",
+        "ActualPrice": 8.49,
+      "price": 5,
+      "productUrl": "https://a.co/d/7SImtQy",
+      "image": "img/019.png"
+    },
+    {
+      "id": "P020",
+      "category": "Home Improvement",
+      "originalName": "BRIOFOX Shower Curtain Rod",
+      "displayName": "Item 020",    
+        "ActualPrice": 16.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/fKdAwPs",
+      "image": "img/020.png"
+    },
+    {
+      "id": "P021",
+      "category": "Home Improvement",
+      "originalName": "OHOB-COOL Hose ID",
+      "displayName": "Item 021",
+        "ActualPrice": 14.49,
+      "price": 8,
+      "productUrl": "https://a.co/d/aOBmJvj",
+      "image": "img/021.png"
+    },
+    {
+      "id": "P022",
+      "category": "Pet Supplies",
+      "originalName": "This muzzle allows dogs to pant and drink while preventing biting and food scavenging, great for daily use, vet visits, and training. Check it out on Amazon - you won't regret it!",
+      "displayName": "Item 022",
+      "ActualPrice": 23.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/flDhGw4",
+      "image": "img/022.png"
+    },
+    {
+      "id": "P023",
+      "category": "Pet Supplies",
+      "originalName": "This soft, comfortable collar won't block your pet's vision and prevents them from licking or biting their injuries while promoting recovery. Check it out on Amazon - you won't regret it!",
+      "displayName": "Item 023",
+        "ActualPrice": 15.49,
+      "price": 10,
+      "productUrl": "https://a.co/d/58eObn7",
+      "image": "img/023.png"
+    },
+    {
+      "id": "P024",
+      "category": "Pet Supplies",
+      "originalName": "Supet Dog Cone Collar",
+      "displayName": "Item 024",
+        "ActualPrice": 19.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/cvjZL3p",
+      "image": "img/024.png"
+    },
+    {
+      "id": "P025",
+      "category": "Medical Supplies",
+      "originalName": "This reusable, non-slip foot cast cover keeps your cast dry during showers or water activities. Made with medical-grade, latex-friendly materials. Check it out now!",
+      "displayName": "Item 025",
+        "ActualPrice": 18.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/9TxSnnh",
+      "image": "img/025.png"
+    },
+    {
+      "id": "P026",
+      "category": "Medical Supplies",
+      "originalName": "Reusable, waterproof cast covers allow showering without getting wound wet. Comfortable and durable design. Others are loving it!",
+      "displayName": "Item 026",
+        "ActualPrice": 17.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/0dPIRQC",
+      "image": "img/026.png"
+    },
+    {
+      "id": "P027",
+      "category": "Baby",
+      "originalName": "Purrfect Baby Pacifier",
+      "displayName": "Item 027",
+        "ActualPrice": 6.99,
+      "price": 2,
+      "productUrl": "https://a.co/d/emx7GhB",
+      "image": "img/027.png"
+    },
+    {
+      "id": "P028",
+      "category": "Home Improvement",
+      "originalName": "Metal Roof Vents Flashing",
+      "displayName": "Item 028",
+      "ActualPrice": 23.99,
+      "price": 10,
+      "productUrl": "https://a.co/d/45CBBZk",
+      "image": "img/028.png"
+    },
+    {
+      "id": "P029",
+      "category": "Computing Accessories",
+      "originalName": "BoxWave Stylus Pen",
+      "displayName": "Item 029",
+        "ActualPrice": 30,
+      "price": 10,
+      "productUrl": "https://a.co/d/0n284Ev",
+      "image": "img/029.png"
+    }
+  ]
+}
